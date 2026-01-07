@@ -10,7 +10,7 @@
   <body>
 
     <nav>
-      <div class="logo">Librio</div>
+      <div class="logo">Sistem Informasi Perpustakaan </div>
       <div class="menu-toggle" id="menu-toggle">
         <span></span><span></span><span></span>
       </div>
