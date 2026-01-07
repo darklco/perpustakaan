@@ -14,7 +14,7 @@ return new class extends Migration
         Schema::create('peminjamen', function (Blueprint $table) {
             $table->id();
             $table->foreignId('user_id')->constrained();
-            $table->foreignId('book_id')->constrained();
+            $table->foreignId('book_id')->constrained('books');
             $table->date('tanggal_pinjam');
             $table->date('jatuh_tempo');
             $table->date('tanggal_kembali')->nullable();

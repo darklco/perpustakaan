@@ -28,8 +28,6 @@
         </div>
     </nav>
 
-
-
                 <!-- Konten -->
                 <div class="container mt-4">
     
